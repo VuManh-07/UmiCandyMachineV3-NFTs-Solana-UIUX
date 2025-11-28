@@ -6,13 +6,10 @@ This repository is for Candy Machine V3, Account Version V2. (This is what you h
 Visible to the user:
 
 - Mint Page:
-![image](https://github.com/MarkSackerberg/umi-cmv3-ui-inofficial/assets/93528482/0ac70bda-5eee-4f6a-8035-ccf127fffc80)
 
 - Successful mint confirmation:
-![image](https://github.com/MarkSackerberg/umi-cmv3-ui-inofficial/assets/93528482/7e671345-914a-4d22-bf9f-763006a66560) 
 
 Visible to the admin:
-![image](https://github.com/MarkSackerberg/umi-cmv3-ui-inofficial/assets/93528482/560f29bd-3d25-411a-b099-9609820ca223)
 
 # What does this repo support?
 You can use this repo to deploy your own candy machine UI. 
@@ -43,7 +40,7 @@ You can use this repo to deploy your own candy machine UI.
   - `tokenGate`
   - `tokenPayment`
 - Multimint (can be deactivated by adding `NEXT_PUBLIC_MULTIMINT=false` to `.env`)
-![image](https://github.com/MarkSackerberg/umi-cmv3-ui-inofficial/assets/93528482/0deada11-73c5-4b81-967d-6313b78739a5)
+
 
 # How to use
 ## Prerequisites
@@ -70,20 +67,13 @@ You can customize the UI by changing the code. If you just want to modify some v
   - `image` is the main image that is shown. You could change it to your project logo.
   - `headerText` is the website header. You could change it to your project name.
 - Decide if you want to allow multiple mints by a single user at the same time and in your `.env` file set `NEXT_PUBLIC_MULTIMINT` accordingly to `true` or `false`. By default a maximum of 15 NFTs can be minted at the same time this is because of wallet limitations. If you want to have less change `NEXT_PUBLIC_MAXMINTAMOUNT` in `.env`.
-- Change Priority fees if you want. By default it is set to the cheapest that is still considered to have priority fees. https://twitter.com/CloakdDev/status/1776661443330339285
+- Change Priority fees if you want. By default it is set to the cheapest that is still considered to have priority fees.
 
 ### Fees
 This ui has a buy me a beer feature. Each mint will transfer a very small amount (0.005) of SOL to a tip wallet. If you do not want to support me feel free to change the NEXT_PUBLIC_BUYMARKBEER variable to false. I would appreachiate it though if you leave it on. 🍻
 
 # To do
 - Add NFT Picker of `nftBurn` and `nftPayment` guards
-
-# Contact / Support
-If you need help with this repo, you can contact me. Also feel free to create an issue or a pull request.
-- [Discord](https://discordapp.com/users/marksackerberg)
-- [Twitter](https://twitter.com/MarkSackerberg)
-
-If you want to work together on projects let me know!
 
 # Disclaimer
 This is not an official project by the Metaplex team. You can use that code at your own risk. I am not responsible for any losses that you might incur by using this code.

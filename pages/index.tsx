@@ -324,7 +324,7 @@ export default function Home() {
             <Center>
               <Box
                 rounded={'lg'}
-                mt={-12}
+                mt={-4}
                 pos={'relative'}>
                 <Image
                   rounded={'lg'}
